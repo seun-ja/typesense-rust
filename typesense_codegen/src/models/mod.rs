@@ -28,6 +28,8 @@ pub mod collection_schema;
 pub use self::collection_schema::CollectionSchema;
 pub mod collection_update_schema;
 pub use self::collection_update_schema::CollectionUpdateSchema;
+pub mod curation_schema;
+pub use self::curation_schema::{Curate, CurateResponse, CurateResponses, DeleteCurateResponse};
 pub mod debug_200_response;
 pub use self::debug_200_response::Debug200Response;
 pub mod delete_documents_200_response;
